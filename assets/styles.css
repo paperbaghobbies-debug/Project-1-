@@ -5,6 +5,12 @@
 body {
     margin: 0;
 }
+.shared-header {
+    background-color: #7F7267;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
 
 .navbar {
     display: flex;
