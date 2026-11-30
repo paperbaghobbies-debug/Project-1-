@@ -77,7 +77,7 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 │           "Featured review text..."      │
 │            ★★★★★ - Client name          │
 │                                          │
-│          [‹] 1 of 4 [Pause] [›]          │
+│          [‹] 1 of 5 [Pause] [›]          │
 │              [Read all reviews]          │
 ├──────────────────────────────────────────┤
 │ Home               Services & Prices     │
@@ -122,7 +122,7 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 |                   "Featured review text goes here..."                          |
 |                          *****  - Client name                                  |
 |                                                                                |
-|                       [<]  1 of 4  [Pause]  [>]                                |
+|                       [<]  1 of 5  [Pause]  [>]                                |
 |                          [Read all reviews]                                    |
 |                                                                                |
 +--------------------------------------------------------------------------------+
@@ -167,7 +167,7 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 │             What clients say             │
 │           "Featured review text..."      │
 │            ★★★★★ - Client name          │
-│          [‹] 1 of 4 [Pause] [›]          │
+│          [‹] 1 of 5 [Pause] [›]          │
 ├──────────────────────────────────────────┤
 │ Home               Services & Prices     │
 │ Gallery            Reviews               │
@@ -209,7 +209,7 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 |                            WHAT CLIENTS SAY                                    |
 |                   "Featured review text goes here..."                          |
 |                          *****  - Client name                                  |
-|                       [<]  1 of 4  [Pause]  [>]                                |
+|                       [<]  1 of 5  [Pause]  [>]                                |
 |                          [Read all reviews]                                    |
 |                                                                                |
 +--------------------------------------------------------------------------------+
@@ -247,7 +247,7 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 │             What clients say             │
 │           "Featured review text..."      │
 │            ★★★★★ - Client name          │
-│          [‹] 1 of 4 [Pause] [›]          │
+│          [‹] 1 of 5 [Pause] [›]          │
 ├──────────────────────────────────────────┤
 │ Home               Services & Prices     │
 │ Gallery            Reviews               │
@@ -286,7 +286,7 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 |                            WHAT CLIENTS SAY                                    |
 |                   "Featured review text goes here..."                          |
 |                          *****  - Client name                                  |
-|                       [<]  1 of 4  [Pause]  [>]                                |
+|                       [<]  1 of 5  [Pause]  [>]                                |
 |                          [Read all reviews]                                    |
 |                                                                                |
 +--------------------------------------------------------------------------------+
@@ -404,7 +404,7 @@ On larger screens, show review cards in three columns, up to three rows at a tim
 │             What clients say             │
 │           "Featured review text..."      │
 │            ★★★★★ - Client name          │
-│          [‹] 1 of 4 [Pause] [›]          │
+│          [‹] 1 of 5 [Pause] [›]          │
 ├──────────────────────────────────────────┤
 │ Home               Services & Prices     │
 │ Gallery            Reviews               │
@@ -448,7 +448,7 @@ On larger screens, show review cards in three columns, up to three rows at a tim
 |                            WHAT CLIENTS SAY                                    |
 |                   "Featured review text goes here..."                          |
 |                          *****  - Client name                                  |
-|                       [<]  1 of 4  [Pause]  [>]                                |
+|                       [<]  1 of 5  [Pause]  [>]                                |
 |                          [Read all reviews]                                    |
 |                                                                                |
 +--------------------------------------------------------------------------------+
@@ -494,7 +494,7 @@ On larger screens, show review cards in three columns, up to three rows at a tim
 │             What clients say             │
 │           "Featured review text..."      │
 │            ★★★★★ - Client name        │
-│          [‹] 1 of 4 [Pause] [›]          │
+│          [‹] 1 of 5 [Pause] [›]          │
 ├──────────────────────────────────────────┤
 │ Home               Services & Prices     │
 │ Gallery            Reviews               │
@@ -543,7 +543,7 @@ On larger screens, show review cards in three columns, up to three rows at a tim
 |                            WHAT CLIENTS SAY                                    |
 |                   "Featured review text goes here..."                          |
 |                          *****  - Client name                                  |
-|                       [<]  1 of 4  [Pause]  [>]                                |
+|                       [<]  1 of 5  [Pause]  [>]                                |
 |                          [Read all reviews]                                    |
 |                                                                                |
 +--------------------------------------------------------------------------------+

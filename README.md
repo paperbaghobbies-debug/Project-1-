@@ -2,7 +2,7 @@
 
 ## Project purpose
 
-- Hair by Lydia is a mobile hairdresser covering Banbury and surrounding villages. The website should build trust and make it easy for visitors to enquire. 
+- Hair by Lydia is a mobile hairdresser covering Banbury and surrounding villages. The website should build trust and make it easy for visitors to enquire about Lydia's services. 
 - Local people looking for a mobile hairdresser may want to see prices and reviews because they are paying for a service in a competitive market. This can help them compare options and feel confident in Lydia’s service.
 - Lydia wants visitors to see her work, meet her, and find clear ways to enquire, view the gallery, and see services and prices. 
 - The site should feel professional and work well on phones, tablets and desktops.
@@ -25,15 +25,38 @@ I adopted mobile-first design using Figma and other sources as a basis for my me
 - [Manifesto for Agile Software Development](https://agilemanifesto.org)
 - [Code Institute - User Experience Essentials](https://lms.codeinstitute.net/learner_module/show/129021?lesson_id=574949&section_id=2215212)
 
+## Sprint plan and progress
+
+Update each sprint’s status as work progresses. Keep planned checks separate from actual test results, and record bugs and fixes when they happen.
+
+| Sprint | Feature and user stories | Status | Definition of complete | Test plan and actual results | Retrospective |
+|---|---|---|---|---|---|
+| **Sprint 0 – Planning and design** | Research and wireframes; supports US01–US09 | Done | The target audience, site purpose, user stories and page layouts are documented. Designs show clear information priority and flow, mobile and desktop layouts, accessible colour and image plans, and user-controlled interactions. | **Design check completed:** reviewed the wireframes against Lydia’s feedback and requirements. **Result:** revised the mobile Reviews layout to one column. This was a design check, not a test of a built website. | Reviewing the mobile layout helped identify and correct the Reviews grid. |
+| **Sprint 1 – Shared header** | Header and navigation; US02 | In progress | The responsive header contains the logo, navigation and enquiry link. The mobile menu opens and closes, and gives clear feedback. The enquiry link points to the form when that page is available. | **Planned:** check mobile, tablet and desktop layouts; use the menu and links with a keyboard; check focus visibility, menu feedback and colour contrast. **Result:** record after testing, including any bugs and fixes. | Complete at sprint end: what went well, what was difficult, and what to improve. |
+| **Sprint 2 – Home and About** | Homepage and About; US01 and US08 | Not started | The Home page clearly introduces Lydia and her service. It includes the hero slideshow with previous, next and pause controls; an About section with Lydia’s photo and confirmed information; and links to Gallery, Services and Enquiry. The featured reviews carousel is included on Home. | **Planned:** check against US01 and US08; test slideshow controls and links; view at mobile, tablet and desktop sizes; check image quality, alternative text and keyboard use. Ask someone unfamiliar with the project whether the site’s purpose and next action are clear. **Result:** record after testing. | Complete at sprint end. |
+| **Sprint 3 – Services and prices** | Services and prices; US06 | Not started | Every listed service has a name, description and “from” price. The page explains that extra travel costs may apply and will be discussed before confirmation. | **Planned:** check the information against details approved by Lydia; check layout and links at mobile, tablet and desktop sizes; check for clipping or horizontal scrolling. **Result:** record after testing. | Complete at sprint end. |
+| **Sprint 4 – Gallery** | Gallery; US04 | Not started | The gallery uses Lydia-approved photos. Use Instagram posts only if they can be displayed reliably; otherwise use the supplied photos. Images have suitable alternative text and can be updated when Lydia provides new ones. | **Planned:** check image quality, alternative text, layout at different screen sizes and gallery links. **Result:** record after testing. | Complete at sprint end. |
+| **Sprint 5 – Reviews** | Reviews page and review carousel; US03 | Not started | The Reviews page contains all five reviews Lydia approved. Cards display in three columns on larger screens and one column on mobile. The featured carousel has previous, pause and next controls, links to the full Reviews page, and appears on every page except Reviews. | **Planned:** check review wording against the approved content; test card layouts and carousel controls with a keyboard and at different screen sizes; check the carousel appears on the required pages. **Result:** record after testing. | Complete at sprint end. |
+| **Sprint 6 – FAQ** | Cancellation policy and FAQs; US07 | Not started | The FAQ states that cancellations with at least two days’ notice have no fee; one day’s notice has a 50% fee; same-day cancellations or not attending has a 100% fee; outstanding fees must be paid before future appointments; and a deposit may be required. | **Planned:** check each answer against Lydia-confirmed policies; check that visitors can find and read the policy on mobile, tablet and desktop. **Result:** record after testing. | Complete at sprint end. |
+| **Sprint 7 – Enquiry and contact** | Enquiry form and social/contact links; US05 and US09; footer enquiry link from US02 | Not started | The form requires the visitor’s name, phone number, email, service of interest and a short description of their request. “How did you hear about Lydia?” is optional. The form does not request a home address or photo uploads at first contact. The page and footer show working, accessible contact and social links. | **Planned:** test valid and invalid form entries, required fields and success/error feedback. Check keyboard access and small-screen layout. Check the form provider’s privacy and delivery suitability before using it for real enquiries. **Result:** record after testing. | Complete at sprint end. |
+| **Sprint 8 – Final testing, documentation and deployment** | Final review of US01–US09 and the whole site | Not started | The site has at least three pages or page areas, uses real project-specific content, and is deployed. The README documents the project purpose, development process, testing and deployment. No known broken internal links or commented-out code remain; any unresolved bugs are explained. | **Planned:** complete and document manual tests for functionality, usability and responsiveness; validate HTML with the W3C validator and CSS with the Jigsaw validator; check links and external-link behaviour; test that the deployed site matches the development version. Add relevant finished-site screenshots and record bugs, fixes and any remaining issues. **Result:** complete after final testing. | Review the full project: what worked, what was difficult, what you learned and what you would improve. |
+
+### Checks to maintain throughout the sprints
+
+- Commit each feature or fix in a small, clearly described commit.
+- Keep the README’s rationale and development history current.
+- Use semantic HTML, a linked external CSS file, responsive layouts and clearly commented code sections.
+- Keep filenames and folders consistent; attribute code taken from external sources.
+- Map completed features and test results back to their user stories and acceptance criteria.
+
 ### Initial questionnaire
 
 - I wanted to understand Lydia's goals, existing ideas and practical needs before deciding how my skills could help.
-- I asked Lydia about her bussiness,customers, preferred styles, services & prices, and how she would like to manage the site.
-- I learnt that Lydia would like a professional site that still reflects her presonality and she focused on making clients feel comfortable.
-- Lydia wants to discuss clients needs before confirming an appointment, so I am considering a contact form to help start that conversation. 
-- Lydia wants visitors to see her work and learn about her, so I am considering a hero slideshow and an About section to showcase her transformations and personality
-- I began exploring colors, style research, and weather an instagram API would work for lydia website gallery which might make updates easier. 
-
+- I asked Lydia about her business, customers, preferred styles, services and prices, and how she would like to manage the site.
+- I learnt that Lydia wanted a professional site that reflects her personality and helps clients feel comfortable.
+- Lydia wanted to discuss clients' needs before confirming an appointment, so I considered a contact form to start that conversation.
+- Lydia wanted visitors to see her work and learn about her, so I considered a hero slideshow and an About section.
+- I began researching colours, styles and whether an Instagram API could be practical for Lydia's gallery.
 - [Read Lydia’s questionnaire](./docs/questionaire-hbl.md)
 
 ### Research and early ideas
@@ -91,7 +114,7 @@ Based on Lydia's feedback and my competitor research, I identified some early fe
 
 ## User stories
 
-- **US01 – Homepage:** As a new visitor, I want to see Lydia's work and learn about her, so I can decide if her services are right for me.
+- **US01 – Homepage:** As a new visitor, I want to see Lydia's work, learn about her and find her services, gallery and enquiry page, so I can decide if her services are right for me and get in touch.
 - **US02 – Enquiry call to action:** As a potential customer, I want an enquiry link on every page, so I can easily get in touch.
 - **US03 – Reviews:** As a potential customer, I want to read genuine client reviews, so I can build trust in Lydia's services.
 - **US04 – Gallery:** As a potential customer, I want to view examples of Lydia's work, so I can see the quality of her styling and colouring.
@@ -113,7 +136,8 @@ The following checks are for the user stories documented so far. They are planne
 - The slideshow controls work on mobile, tablet and desktop.
 - An About Lydia section includes a photo of Lydia and an introduction about her.
 - The About Lydia section includes information about her skills and training.
-- The About Lydia section includes links to the Gallery and Enquiry pages.
+- The About Lydia section includes links to the Gallery and Services pages.
+- Visitors can reach the Enquiry page using the header button.
 - A featured reviews carousel appears on the homepage.
 - The reviews carousel is clickable and takes visitors to the full Reviews page.
 - The homepage layout works on mobile, tablet and desktop without content being cut off or causing horizontal scrolling.
@@ -145,11 +169,11 @@ The following checks are for the user stories documented so far. They are planne
 - The gallery layout is easy to view and navigate on different screen sizes.
 - Visitors can view the images without content being cut off or causing horizontal scrolling.
 ### US05 – Enquiry form
-- The form collects the contact details Lydia needs to respond, including a required email address and phone number.
-- Visitors must provide a short description of the service they are interested in or the advice they need.
+- Visitors must provide their name, email address and phone number.
+- Visitors must provide the service they are interested in and a short description of their request or the advice they need.
 - The form does not ask for a home address or photo uploads at first contact.
 - An optional “How did you hear about Lydia?” dropdown includes Word of mouth, Google/search, Instagram, Facebook, Other and Prefer not to say.
-- When a form is submitted successfully, the enquiry is sent to Lydia and the visitor receives a confirmation.
+- When a form is submitted successfully, the enquiry is delivered to Lydia and the visitor receives an automatic acknowledgement email.
 - The form service's delivery, privacy and automatic acknowledgement features are checked before it is used for real enquiries.
 - The form works on mobile, tablet and desktop without content being cut off or causing horizontal scrolling.
 ### US06 – Services and prices
@@ -179,9 +203,13 @@ The following checks are for the user stories documented so far. They are planne
 - **09/11/2026 – Later design decision:** After looking at FormSubmit's privacy policy and endpoint information, I decided to keep the enquiry form simple and only ask for the contact details and information needed for first contact. I will leave out home addresses and photo uploads for now, as I want to limit the amount of personal information being collected through the website. I still need to decide if FormSubmit is suitable before using it for real enquiries.
 
 
-- How did the client’s needs and research influence your design?
-- Explain key choices for layout, colours, navigation and accessibility.
-- Link to your wireframes or sketches.
+Lydia's questionnaire and follow-up feedback helped shape the website's structure. She preferred separate pages rather than one long page, while agreeing that the About section could remain on the Home page.
+
+I planned a clear enquiry link in the header and footer so visitors can find a way to contact Lydia from any page. The Home page introduces Lydia and her work, while separate pages make services, prices, reviews and the gallery easier to find.
+
+I researched colour contrast, responsive layouts and accessible interactions to guide the design. These decisions will need to be checked on the built website as development progresses.
+
+The planned mobile and desktop layouts are shown in my [wireframes](./docs/wireframes.md).
 
 ## Wireframes & Layout 
 ```text
@@ -213,11 +241,11 @@ MOBILE                                           DESKTOP
 |       [Gallery]  [Services]              |     |                   "Featured review text goes here..."                         |
 +------------------------------------------+     |                          ***** - Client name                                  |
 |            WHAT CLIENTS SAY              |     |                                                                                |
-|                                          |     |                       [<] 1 of 4 [Pause] [>]                                  |
+|                                          |     |                       [<] 1 of 5 [Pause] [>]                                  |
 |      "Featured review text..."           |     |                          [Read all reviews]                                    |
 |       ***** - Client name                |     +--------------------------------------------------------------------------------+
 |                                          |     | HAIR BY LYDIA       EXPLORE                 GET IN TOUCH                      |
-|       [<] 1 of 4 [Pause] [>]             |     |                     Home                    Make an enquiry                   |
+|       [<] 1 of 5 [Pause] [>]             |     |                     Home                    Make an enquiry                   |
 |        [Read all reviews]                |     |                     Services & Prices       Instagram                         |
 +------------------------------------------+     |                     Gallery                 Facebook                         |
 | Home             Services & Prices       |     |                     Reviews                 WhatsApp                         |
@@ -233,29 +261,35 @@ See my wireframes for the planned mobile and desktop page layouts: [view the wir
 
 
 
-## Colors & Font 
+## Colours and fonts
 
+The colour palette is informed by Lydia's preferences and my feature research. Final colour and font choices will be documented here as they are implemented and tested.
+
+Colour combinations will be checked for readable contrast on the finished website.
 
 ## Features and development
 
-- Describe the features you build and why.
-- Explain any important changes or challenges during development.
+### Shared header — in progress
+
+The Home page currently contains the initial shared header structure, including the logo, navigation links and an enquiry button. The stylesheet includes initial mobile and desktop navigation layouts.
+
+The mobile menu interaction is not yet implemented. Some navigation links point to pages that have not yet been created.
+
+As each feature is built, I will document what it does, why it was chosen and any important changes or challenges.
 
 ## Testing
 
-- Summarise how you tested functionality, usability and responsiveness.
-- Link to testing.md for procedures, results, bugs and fixes.
+Testing is planned throughout development. I will record the test steps, expected result, actual result, and any bugs, fixes or unresolved issues.
+
+Final checks will include functionality, keyboard access, responsiveness, internal links, and HTML and CSS validation. The deployed site will also be tested.
 
 ## Deployment
 
-- Explain how you deployed the finished site.
-- Link to the live website when available.
+Deployment has not yet been completed. Once the site is deployed, I will add the live link and the steps used to deploy it.
 
 ## Review and future improvements
 
-- What worked well?
-- What would you improve?
-- Are there any unresolved issues?
+A full review will be completed after development and testing. It will cover what worked well, challenges, lessons learned, unresolved issues and possible improvements.
 
 ## References and supporting evidence
 - [Read Lydia’s questionnaire](./docs/questionaire-hbl.md)
