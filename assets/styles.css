@@ -22,7 +22,7 @@ body {
 
 .site-logo img {
     display: block;
-    width: 80px;
+    width: clamp(96px, 12vw, 144px); /* Scale the logo with the viewport, between 96px and 144px. */
     height: auto;
 }
 
@@ -38,6 +38,19 @@ body {
     margin: 0;
     padding: 0;
     list-style: none;
+}
+
+#navigation-links a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 0.5rem;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+#navigation-links a:hover {
+    color: #fff3b0;
 }
 
 .menu-toggle {
