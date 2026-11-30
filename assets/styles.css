@@ -27,7 +27,25 @@ body {
 }
 
 .enquiry-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 0;
+    padding: 0.5rem;
     margin-left: auto;
+    background-color: #ffffff;
+    color: #35291f;
+    font-size: 0.875rem;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 0.25rem;
+    box-sizing: border-box;
+}
+
+.enquiry-button:hover {
+    background-color: #eadba5;
+    color: #333333;
 }
 
 #navigation-links {
@@ -89,10 +107,10 @@ body {
         margin-left: auto;
     }
 
-    .enquiry-button {
-        order: 1;
-        margin-left: 0;
-    }
+   .enquiry-button {
+    order: 1;
+    margin-left: 0;
+}
 
     .js-enabled .menu-toggle {
     display: none;
