@@ -57,6 +57,27 @@ body {
     display: none;
 }
 
+.js-enabled .menu-toggle {
+    display: block;
+    min-width: 44px;
+    min-height: 44px;
+    border: 0;
+    background: transparent;
+    color: #ffffff;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Hide the mobile links only when JavaScript sets the menu to closed. */
+.js-enabled .menu-toggle[aria-expanded="false"] + #navigation-links {
+    display: none;
+}
+
+.menu-toggle:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
 /* ==========================================================================
    2. DESKTOP NAVBAR
    ========================================================================== */
@@ -72,4 +93,13 @@ body {
         order: 1;
         margin-left: 0;
     }
+
+    .js-enabled .menu-toggle {
+    display: none;
+}
+
+/* Keep desktop links visible even if the mobile menu was closed. */
+.js-enabled .menu-toggle[aria-expanded="false"] + #navigation-links {
+    display: flex;
+}
 }
