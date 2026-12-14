@@ -130,6 +130,9 @@ How do you feel about the overall direction and these colours?
 - She would rather send new photos and price changes to someone else to update.
 - She provided her social media and WhatsApp details for the website and plans to set up a new email address.
 
+### Follow-up on 14/12/2026
+
+Lydia agreed that repeating calls to action throughout the Home page could feel overwhelming. The current plan is to keep calls to action out of the hero slideshow and put Gallery and Enquiry links in the About section. Her earlier feedback about encouraging enquiries remains recorded above.
 
 
 

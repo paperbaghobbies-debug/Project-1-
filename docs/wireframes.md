@@ -10,7 +10,7 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 
 ```text
 ┌──────────────────────────────────────────┐
-│ ✦ Hair by Lydia  [Make an enquiry]  [☰] │
+│ ✦ Hair by Lydia                 [☰ Menu] │
 └──────────────────────────────────────────┘
 ```
 
@@ -18,13 +18,14 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 
 ```text
 ┌──────────────────────────────────────────┐
-│ ✦ Hair by Lydia  [Make an enquiry]  [×] │
+│ ✦ Hair by Lydia                 [× Menu] │
 ├──────────────────────────────────────────┤
 │ Home                                     │
 │ Services & Prices                        │
 │ Gallery                                  │
 │ Reviews                                  │
 │ FAQ                                      │
+│ [Make an enquiry]                        │
 └──────────────────────────────────────────┘
 ```
 
@@ -47,7 +48,7 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 **Mobile**
 ```text
 ┌──────────────────────────────────────────┐
-│ ✦ Hair by Lydia  [Make an enquiry]  [☰] │
+│ ✦ Hair by Lydia                 [☰ Menu] │
 ├──────────────────────────────────────────┤
 │                                          │
 │               HERO HAIR PHOTO            │
@@ -57,7 +58,6 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 │   Mobile hairdresser in Banbury and      │
 │           nearby villages                │
 │                                          │
-│             [Make an enquiry]            │
 ├──────────────────────────────────────────┤
 │                About Lydia               │
 │                                          │
@@ -70,7 +70,7 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 │ Short personal introduction about Lydia, │
 │ her experience and training.             │
 │                                          │
-│          [Gallery]   [Services]           │
+│       [Gallery]  [Make an enquiry]       │
 ├──────────────────────────────────────────┤
 │             What clients say             │
 │                                          │
@@ -101,8 +101,6 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 |                              Hair by Lydia                                     |
 |                 Mobile hairdresser in Banbury and nearby villages             |
 |                                                                                |
-|                          [Make an enquiry]                                     |
-|                                                                                |
 |                         [<]  [Pause]  [>]                                      |
 |                                                                                |
 +--------------------------------------------------------------------------------+
@@ -113,7 +111,7 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 |       |      LYDIA'S PHOTO      |     her experience and training.            |
 |       |                         |                                              |
 |       |                         |                                              |
-|       +-------------------------+     [Gallery]  [Services]                    |
+|       +-------------------------+     [Gallery]  [Make an enquiry]             |
 |                                                                                |
 +--------------------------------------------------------------------------------+
 |                                                                                |
@@ -142,7 +140,7 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 **Mobile**
 ```text
 ┌──────────────────────────────────────────┐
-│ ✦ Hair by Lydia  [Make an enquiry]  [☰] │
+│ ✦ Hair by Lydia                 [☰ Menu] │
 ├──────────────────────────────────────────┤
 │             Services & Prices            │
 │              Short introduction          │
@@ -228,7 +226,7 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 
 ```text
 ┌──────────────────────────────────────────┐
-│ ✦ Hair by Lydia  [Make an enquiry]  [☰] │
+│ ✦ Hair by Lydia                 [☰ Menu] │
 ├──────────────────────────────────────────┤
 │                  Gallery                 │
 │              Short introduction          │
@@ -308,7 +306,7 @@ On larger screens, show review cards in three columns, up to three rows at a tim
 **Mobile**
 ```text
 ┌──────────────────────────────────────────┐
-│ ✦ Hair by Lydia  [Make an enquiry]  [☰] │
+│ ✦ Hair by Lydia                 [☰ Menu] │
 ├──────────────────────────────────────────┤
 │                  Reviews                 │
 │           Read what clients say          │
@@ -386,7 +384,7 @@ On larger screens, show review cards in three columns, up to three rows at a tim
 
 ```text
 ┌──────────────────────────────────────────┐
-│ ✦ Hair by Lydia  [Make an enquiry]  [☰] │
+│ ✦ Hair by Lydia                 [☰ Menu] │
 ├──────────────────────────────────────────┤
 │         Frequently asked questions       │
 │                                          │
@@ -467,7 +465,7 @@ On larger screens, show review cards in three columns, up to three rows at a tim
 **Mobile**
 ```text
 ┌──────────────────────────────────────────┐
-│ ✦ Hair by Lydia  [Make an enquiry]  [☰] │
+│ ✦ Hair by Lydia                 [☰ Menu] │
 ├──────────────────────────────────────────┤
 │              Make an enquiry             │
 │ A short note about getting in touch and  │
