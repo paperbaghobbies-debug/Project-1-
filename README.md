@@ -32,7 +32,7 @@ Update each sprint’s status as work progresses. Keep planned checks separate f
 | Sprint | Feature and user stories | Status | Definition of complete | Test plan and actual results | Retrospective |
 |---|---|---|---|---|---|
 | **Sprint 0 – Planning and design** | Research and wireframes; supports US01–US09 | Done | The target audience, site purpose, user stories and page layouts are documented. Designs show clear information priority and flow, mobile and desktop layouts, accessible colour and image plans, and user-controlled interactions. | **Design check completed:** reviewed the wireframes against Lydia’s feedback and requirements. **Result:** revised the mobile Reviews layout to one column. This was a design check, not a test of a built website. | Reviewing the mobile layout helped identify and correct the Reviews grid. |
-| **Sprint 1 – Shared header** | Header and navigation; US02 | In progress | The responsive header contains the logo, navigation and enquiry link. The mobile menu opens and closes, and gives clear feedback. The enquiry link points to the form when that page is available. | **Planned:** check mobile, tablet and desktop layouts; use the menu and links with a keyboard; check focus visibility, menu feedback and colour contrast. **Result:** record after testing, including any bugs and fixes. | Complete at sprint end: what went well, what was difficult, and what to improve. |
+| **Sprint 1 – Shared header** | Header and navigation; US02 | In progress | The responsive header contains the logo, navigation and enquiry link. The mobile menu opens and closes, and gives clear feedback. The enquiry link points to the form when that page is available. | **Completed:** responsive, keyboard, menu state, JavaScript-disabled and contrast checks; see [testing](./testing.md). **Outstanding:** test links to pages as they are built and use a screen reader. | Responsive and keyboard checks helped improve focus visibility and prevent the open menu covering focused content. |
 | **Sprint 2 – Home and About** | Homepage and About; US01 and US08 | Not started | The Home page clearly introduces Lydia and her service. Its hero slideshow has previous, next and pause controls but no call-to-action links. The About section includes Lydia’s photo, confirmed information, and links to Gallery and Enquiry. The featured reviews carousel is included on Home. | **Planned:** check against US01 and US08; test slideshow controls and links; view at mobile, tablet and desktop sizes; check image quality, alternative text and keyboard use. Ask someone unfamiliar with the project whether the site’s purpose and next action are clear. **Result:** record after testing. | Complete at sprint end. |
 | **Sprint 3 – Services and prices** | Services and prices; US06 | Not started | Every listed service has a name, description and “from” price. The page explains that extra travel costs may apply and will be discussed before confirmation. | **Planned:** check the information against details approved by Lydia; check layout and links at mobile, tablet and desktop sizes; check for clipping or horizontal scrolling. **Result:** record after testing. | Complete at sprint end. |
 | **Sprint 4 – Gallery** | Gallery; US04 | Not started | The gallery uses Lydia-approved photos. Use Instagram posts only if they can be displayed reliably; otherwise use the supplied photos. Images have suitable alternative text and can be updated when Lydia provides new ones. | **Planned:** check image quality, alternative text, layout at different screen sizes and gallery links. **Result:** record after testing. | Complete at sprint end. |
@@ -204,6 +204,7 @@ The following checks are for the user stories documented so far. They are planne
 - **09/11/2026 – Later design decision:** After looking at FormSubmit's privacy policy and endpoint information, I decided to keep the enquiry form simple and only ask for the contact details and information needed for first contact. I will leave out home addresses and photo uploads for now, as I want to limit the amount of personal information being collected through the website. I still need to decide if FormSubmit is suitable before using it for real enquiries.
 - **14/12/2026 – Mobile header:** I moved the enquiry link into the mobile menu because it sat too close to the logo on narrow screens. It remains visible in the desktop header. This saves space but means mobile visitors need to open the menu to reach it, so I will check that it is easy to find and use. An enquiry link is also planned for the footer.
 - **14/12/2026 – Home hero and About:** After considering enquiry, then Services and Gallery links in the hero, I decided the slideshow should have no calls to action. Lydia agreed that repeating calls to action throughout Home could feel overwhelming. Instead, the About section will link to Gallery and Enquiry; enquiry remains accessible through the header or mobile menu and the planned footer. I will test whether visitors can find the enquiry route easily.
+- **14/12/2026 – Shared footer:** I chose a smaller logo, contact links in the centre and navigation on the right for desktop. On mobile, navigation appears above centred social links to keep the layout clear on narrow screens. The header and footer use a darker taupe with gold hover text to retain the branding while improving contrast.
 
 
 Lydia's questionnaire and follow-up feedback helped shape the website's structure. She preferred separate pages rather than one long page, while agreeing that the About section could remain on the Home page.
@@ -272,11 +273,15 @@ Colour combinations will be checked for readable contrast on the finished websit
 
 ## Features and development
 
-### Shared header — in progress
+### Shared header — implemented on Home
 
-The Home page currently contains the initial shared header structure, including the logo, navigation links and an enquiry button. The stylesheet includes initial mobile and desktop navigation layouts.
+The Home page contains a responsive header with the logo, navigation links and an enquiry link. On mobile, the enquiry link sits inside the menu.
 
-The mobile menu opens and closes, with the enquiry link inside it. Some navigation links point to pages that have not yet been created; the updated menu needs retesting.
+The menu, responsive layout, keyboard focus and JavaScript-disabled fallback have been checked; results are in [testing.md](./testing.md). Some links point to pages that have not yet been created and need testing when those pages are built.
+
+### Shared footer — implemented on Home
+
+The Home page includes a responsive footer with navigation, an enquiry link and Lydia's supplied social and WhatsApp links. Layout and keyboard checks are recorded in [testing.md](./testing.md), along with the project owner's report that the social media links work. The footer needs to be added to future pages; screen-reader testing and links to pages not yet built remain outstanding.
 
 As each feature is built, I will document what it does, why it was chosen and any important changes or challenges.
 

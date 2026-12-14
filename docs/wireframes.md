@@ -125,14 +125,14 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 |                                                                                |
 +--------------------------------------------------------------------------------+
 |                                                                                |
-|  HAIR BY LYDIA          EXPLORE                 GET IN TOUCH                   |
-|                         Home                    Make an enquiry                |
-|                         Services & Prices       Instagram                      |
-|                         Gallery                 Facebook                       |
-|                         Reviews                 WhatsApp                       |
-|                         FAQ                                                    |
+|  HAIR BY LYDIA          GET IN TOUCH            EXPLORE                        |
+|                         Make an enquiry         Home                           |
+|                         Instagram               Services & Prices              |
+|                         Facebook                Gallery                        |
+|                         WhatsApp                Reviews                        |
+|                                                 FAQ                            |
 |                                                                                |
-|  (c) Hair by Lydia. All rights reserved.                                       |
+|                       (c) Hair by Lydia. All rights reserved.                  |
 +--------------------------------------------------------------------------------+
 ```
 
@@ -212,14 +212,14 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 |                                                                                |
 +--------------------------------------------------------------------------------+
 |                                                                                |
-|  HAIR BY LYDIA          EXPLORE                 GET IN TOUCH                   |
-|                         Home                    Make an enquiry                |
-|                         Services & Prices       Instagram                      |
-|                         Gallery                 Facebook                       |
-|                         Reviews                 WhatsApp                       |
-|                         FAQ                                                    |
+|  HAIR BY LYDIA          GET IN TOUCH            EXPLORE                        |
+|                         Make an enquiry         Home                           |
+|                         Instagram               Services & Prices              |
+|                         Facebook                Gallery                        |
+|                         WhatsApp                Reviews                        |
+|                                                 FAQ                            |
 |                                                                                |
-|  (c) Hair by Lydia. All rights reserved.                                       |
+|                       (c) Hair by Lydia. All rights reserved.                  |
 +--------------------------------------------------------------------------------+
 ```
 ## 3. Gallery Mobile
@@ -289,14 +289,14 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 |                                                                                |
 +--------------------------------------------------------------------------------+
 |                                                                                |
-|  HAIR BY LYDIA          EXPLORE                 GET IN TOUCH                   |
-|                         Home                    Make an enquiry                |
-|                         Services & Prices       Instagram                      |
-|                         Gallery                 Facebook                       |
-|                         Reviews                 WhatsApp                       |
-|                         FAQ                                                    |
+|  HAIR BY LYDIA          GET IN TOUCH            EXPLORE                        |
+|                         Make an enquiry         Home                           |
+|                         Instagram               Services & Prices              |
+|                         Facebook                Gallery                        |
+|                         WhatsApp                Reviews                        |
+|                                                 FAQ                            |
 |                                                                                |
-|  (c) Hair by Lydia. All rights reserved.                                       |
+|                       (c) Hair by Lydia. All rights reserved.                  |
 +--------------------------------------------------------------------------------+
 ```
 ## 4. Reviews
@@ -369,14 +369,14 @@ On larger screens, show review cards in three columns, up to three rows at a tim
 |                                                                                |
 +--------------------------------------------------------------------------------+
 |                                                                                |
-|  HAIR BY LYDIA          EXPLORE                 GET IN TOUCH                   |
-|                         Home                    Make an enquiry                |
-|                         Services & Prices       Instagram                      |
-|                         Gallery                 Facebook                       |
-|                         Reviews                 WhatsApp                       |
-|                         FAQ                                                    |
+|  HAIR BY LYDIA          GET IN TOUCH            EXPLORE                        |
+|                         Make an enquiry         Home                           |
+|                         Instagram               Services & Prices              |
+|                         Facebook                Gallery                        |
+|                         WhatsApp                Reviews                        |
+|                                                 FAQ                            |
 |                                                                                |
-|  (c) Hair by Lydia. All rights reserved.                                       |
+|                       (c) Hair by Lydia. All rights reserved.                  |
 +--------------------------------------------------------------------------------+
 ```
 ## 5. FAQ
@@ -451,14 +451,14 @@ On larger screens, show review cards in three columns, up to three rows at a tim
 |                                                                                |
 +--------------------------------------------------------------------------------+
 |                                                                                |
-|  HAIR BY LYDIA          EXPLORE                 GET IN TOUCH                   |
-|                         Home                    Make an enquiry                |
-|                         Services & Prices       Instagram                      |
-|                         Gallery                 Facebook                       |
-|                         Reviews                 WhatsApp                       |
-|                         FAQ                                                    |
+|  HAIR BY LYDIA          GET IN TOUCH            EXPLORE                        |
+|                         Make an enquiry         Home                           |
+|                         Instagram               Services & Prices              |
+|                         Facebook                Gallery                        |
+|                         WhatsApp                Reviews                        |
+|                                                 FAQ                            |
 |                                                                                |
-|  (c) Hair by Lydia. All rights reserved.                                       |
+|                       (c) Hair by Lydia. All rights reserved.                  |
 +--------------------------------------------------------------------------------+
 ```
 ## 6. Enquiry / Contact
@@ -546,14 +546,14 @@ On larger screens, show review cards in three columns, up to three rows at a tim
 |                                                                                |
 +--------------------------------------------------------------------------------+
 |                                                                                |
-|  HAIR BY LYDIA          EXPLORE                 GET IN TOUCH                   |
-|                         Home                    Make an enquiry                |
-|                         Services & Prices       Instagram                      |
-|                         Gallery                 Facebook                       |
-|                         Reviews                 WhatsApp                       |
-|                         FAQ                                                    |
+|  HAIR BY LYDIA          GET IN TOUCH            EXPLORE                        |
+|                         Make an enquiry         Home                           |
+|                         Instagram               Services & Prices              |
+|                         Facebook                Gallery                        |
+|                         WhatsApp                Reviews                        |
+|                                                 FAQ                            |
 |                                                                                |
-|  (c) Hair by Lydia. All rights reserved.                                       |
+|                       (c) Hair by Lydia. All rights reserved.                  |
 +--------------------------------------------------------------------------------+
 ```
 

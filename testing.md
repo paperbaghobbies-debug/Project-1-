@@ -42,3 +42,31 @@ The screenshot below shows the closed menu at 375 × 667:
 - **Expected result:** `aria-expanded` is `true` when the menu is open and `false` when it is closed.
 - **Actual result:** The attribute changed correctly as the menu opened and closed.
 - **Status:** Pass.
+
+## Header and footer accessibility retest
+
+- **Date:** 14/12/2026
+- **Environment:** Automated browser checks in VS Code's Chromium-based browser with temporary Home content.
+- **Keyboard:** Used Tab at 320 × 800, 375 × 667, 320 × 400 and 1440 × 900. Shift+Tab at 320 × 800 showed a white focus outline on the logo. Focused controls remained visible while tabbing through the page, including with the mobile menu open.
+- **Short screens:** At 320 × 400, the open mobile header scrolls with the page rather than remaining sticky, leaving room for focused content.
+- **Footer targets:** Visible footer links measured at least 44 × 44 CSS pixels at widths of 320, 375, 768, 1024 and 1440 pixels.
+- **Hover contrast:** The gold navigation and footer hover text has a calculated contrast ratio of 4.81:1 against the taupe background. The normal white text has a ratio of 6.17:1.
+- **JavaScript disabled:** At 320 × 800, the menu button was hidden, the navigation links remained visible, and the header scrolled with the page.
+- **Status:** Pass for the checks above. Screen-reader use and social link destinations were not tested in this automated check.
+
+### Mobile footer layout retest
+
+- **Date:** 14/12/2026
+- **Environment:** Automated checks in VS Code's Chromium-based browser at widths of 200, 280, 320, 375, 767, 768 and 1440 CSS pixels.
+- **Results:** At 320–767 pixels, navigation appeared in two columns above the social links. Below 320 pixels, both groups stacked. At 768 pixels and above, the desktop layout remained in place. No horizontal overflow was detected, and the footer links measured at least 44 × 44 CSS pixels.
+- **Accessibility:** At mobile and desktop widths, one footer navigation and one enquiry link were visible. Tab order followed each layout. A simulated Georgia fallback font also kept the social links on one row at 320 pixels.
+- **Status:** Pass for the checks above. Screen-reader use was not tested.
+
+
+![Mobile header and footer at an emulated 393 by 852](./evidence/testing/mobile-footer-layout.png)
+
+### Social media links
+
+- **Date:** 14/12/2026
+- **Result:** The project owner reported that all social media links work.
+- **Status:** Pass as reported. The test method and environment were not provided.
