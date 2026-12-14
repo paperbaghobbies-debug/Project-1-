@@ -4,7 +4,24 @@
 
 body {
     margin: 0;
+    font-family: Arial, sans-serif;
 }
+
+.navbar,
+h1,
+h2,
+h3 {
+    font-family: "Noto Serif Display", Georgia, serif;
+}
+
+.navbar,
+h1,
+h2,
+h3 {
+    font-style: italic;
+    font-stretch: 62.5%;
+}
+
 .shared-header {
     background-color: #7F7267;
     position: sticky;
@@ -16,13 +33,13 @@ body {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 1rem;
-    padding: 1rem;
+    gap: 0.75rem;
+    padding: 0.5rem clamp(1rem, 5vw, 3rem);
 }
 
 .site-logo img {
     display: block;
-    width: clamp(96px, 12vw, 144px); /* Scale the logo with the viewport, between 96px and 144px. */
+    width: clamp(80px, 10vw, 112px);
     height: auto;
 }
 
@@ -31,34 +48,35 @@ body {
     align-items: center;
     justify-content: center;
     min-height: 44px;
-    min-width: 0;
-    padding: 0.5rem;
-    margin-left: auto;
-    background-color: #ffffff;
+    padding: 0.5rem 0.75rem;
+    background-color: #eee5e0;
+    border: 1px solid #e3d3c2;
     color: #35291f;
-    font-size: 0.875rem;
+    font-size: 1rem;
+    font-weight: 600;
     text-align: center;
     text-decoration: none;
-    border-radius: 0.25rem;
+    border-radius: 0.5rem;
     box-sizing: border-box;
 }
 
 .enquiry-button:hover {
-    background-color: #eadba5;
+    background-color: #dfcec4;
     color: #333333;
 }
 
 #navigation-links {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
+    gap: 0;
     width: 100%;
     margin: 0;
-    padding: 0;
+    padding: 0.25rem 0 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
     list-style: none;
 }
 
-#navigation-links a {
+#navigation-links a:not(.enquiry-button) {
     display: flex;
     align-items: center;
     min-height: 44px;
@@ -67,8 +85,16 @@ body {
     text-decoration: none;
 }
 
-#navigation-links a:hover {
+#navigation-links li + li {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#navigation-links a:not(.enquiry-button):hover {
     color: #fff3b0;
+}
+
+#navigation-links .nav-enquiry {
+    padding-top: 0.75rem;
 }
 
 .menu-toggle {
@@ -76,7 +102,10 @@ body {
 }
 
 .js-enabled .menu-toggle {
-    display: block;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    margin-left: auto;
     min-width: 44px;
     min-height: 44px;
     border: 0;
@@ -86,11 +115,18 @@ body {
     cursor: pointer;
 }
 
+.menu-label {
+    font-family: "Noto Serif Display", Georgia, serif;
+    font-size: 1rem;
+}
+
 /* Hide the mobile links only when JavaScript sets the menu to closed. */
 .js-enabled .menu-toggle[aria-expanded="false"] + #navigation-links {
     display: none;
 }
 
+.enquiry-button:focus-visible,
+#navigation-links a:focus-visible,
 .menu-toggle:focus-visible {
     outline: 3px solid #ffffff;
     outline-offset: 3px;
@@ -103,14 +139,21 @@ body {
 @media (min-width: 768px) {
     #navigation-links {
         flex-direction: row;
+        align-items: center;
+        gap: 0.75rem;
         width: auto;
         margin-left: auto;
+        padding: 0;
+        border-top: 0;
     }
 
-   .enquiry-button {
-    order: 1;
-    margin-left: 0;
-}
+    #navigation-links li + li {
+        border-top: 0;
+    }
+
+    #navigation-links .nav-enquiry {
+        padding-top: 0;
+    }
 
     .js-enabled .menu-toggle {
     display: none;
