@@ -385,3 +385,90 @@ h3 {
         margin-top: 0;
     }
 }
+
+/* Home hero slideshow */
+.hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    background: #35291f;
+    color: #ffffff;
+    text-align: center;
+}
+
+.hero-images {
+    grid-area: 1 / 1;
+    width: 100%;
+}
+
+.hero-slide {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-slide[hidden],
+.hero-controls[hidden] {
+    display: none;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    grid-area: 1 / 1;
+    z-index: 1;
+    width: 100%;
+    padding: 3rem 1rem;
+    box-sizing: border-box;
+}
+
+.hero h1 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+}
+
+.hero-content p {
+    margin: 0.75rem 0;
+}
+
+.hero-placeholder {
+    font-size: 0.875rem;
+}
+
+.hero-controls:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.hero-controls button {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    border: 1px solid #ffffff;
+    border-radius: 0.5rem;
+    background: #35291f;
+    color: #ffffff;
+    font: inherit;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.hero-controls button:hover {
+    background: #6c5f55;
+}
+
+.hero-controls button:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}

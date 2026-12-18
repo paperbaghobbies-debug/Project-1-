@@ -30,3 +30,74 @@ window.addEventListener("resize", updateHeaderScrollOffset);
 if ("ResizeObserver" in window) {
     new ResizeObserver(updateHeaderScrollOffset).observe(sharedHeader);
 }
+
+/* Home hero slideshow */
+const hero = document.querySelector(".hero");
+
+if (hero) {
+    const slides = hero.querySelectorAll(".hero-slide");
+    const controls = hero.querySelector(".hero-controls");
+    const previous = hero.querySelector(".hero-previous");
+    const pause = hero.querySelector(".hero-pause");
+    const next = hero.querySelector(".hero-next");
+    const status = hero.querySelector(".hero-status");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    let current = 0;
+    let timer = null;
+
+    function showSlide(index, announce = false) {
+        slides[current].hidden = true;
+        current = (index + slides.length) % slides.length;
+        slides[current].hidden = false;
+
+        if (announce) {
+            status.textContent =
+                `Slide ${current + 1} of ${slides.length}: ${slides[current].alt}`;
+        }
+    }
+
+    function startRotation() {
+        clearInterval(timer);
+        timer = setInterval(() => showSlide(current + 1), 8000);
+        pause.textContent = "⏸";
+        pause.setAttribute("aria-label", "Pause slideshow");
+    }
+
+    function stopRotation() {
+        clearInterval(timer);
+        timer = null;
+        pause.textContent = "▶";
+        pause.setAttribute("aria-label", "Play slideshow");
+    }
+
+    previous.addEventListener("click", () => {
+        showSlide(current - 1, true);
+        if (timer !== null) startRotation();
+    });
+
+    next.addEventListener("click", () => {
+        showSlide(current + 1, true);
+        if (timer !== null) startRotation();
+    });
+
+    pause.addEventListener("click", () => {
+        if (timer === null) {
+            startRotation();
+        } else {
+            stopRotation();
+        }
+    });
+
+    reducedMotion.addEventListener("change", (event) => {
+        if (event.matches) stopRotation();
+    });
+
+    controls.hidden = false;
+
+    if (reducedMotion.matches) {
+        stopRotation();
+    } else {
+        startRotation();
+    }
+}
