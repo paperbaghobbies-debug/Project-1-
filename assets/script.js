@@ -71,6 +71,13 @@ if (hero) {
         pause.setAttribute("aria-label", "Play slideshow");
     }
 
+    hero.addEventListener("focusin", (event) => {
+        if (!hero.contains(event.relatedTarget) &&
+            event.target.matches(":focus-visible") && timer !== null) {
+            stopRotation();
+        }
+    });
+
     previous.addEventListener("click", () => {
         showSlide(current - 1, true);
         if (timer !== null) startRotation();
