@@ -108,3 +108,117 @@ if (hero) {
         startRotation();
     }
 }
+
+/* Home review carousel */
+const reviewCarousel = document.querySelector(".reviews-section");
+
+if (reviewCarousel) {
+    const slides = reviewCarousel.querySelectorAll(".review-slide");
+    const controls = reviewCarousel.querySelector(".review-controls");
+    const pause = reviewCarousel.querySelector(".review-pause");
+    const dots = reviewCarousel.querySelectorAll(".review-dot");
+    const status = reviewCarousel.querySelector(".review-status");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    let current = 0;
+    let timer = null;
+
+    function showReview(index, direction = 1, animate = true, announce = false) {
+        const outgoing = slides[current];
+        current = (index + slides.length) % slides.length;
+        const incoming = slides[current];
+
+        slides.forEach((slide, slideIndex) => {
+            slide.setAttribute("aria-hidden", String(slideIndex !== current));
+            slide.inert = slideIndex !== current;
+            slide.classList.remove("is-active", "is-before", "is-after");
+        });
+
+        if (animate) {
+            outgoing.classList.add(direction > 0 ? "is-before" : "is-after");
+            incoming.classList.add(direction > 0 ? "is-after" : "is-before");
+            incoming.getBoundingClientRect();
+        }
+
+        incoming.classList.remove("is-before", "is-after");
+        incoming.classList.add("is-active");
+        dots.forEach((dot, dotIndex) => {
+            if (dotIndex === current) {
+                dot.setAttribute("aria-current", "true");
+            } else {
+                dot.removeAttribute("aria-current");
+            }
+        });
+
+        if (announce) {
+            const quote = slides[current].querySelector("blockquote").textContent.trim();
+            const client = slides[current].querySelector("figcaption").textContent.trim();
+            status.textContent =
+                `Review ${current + 1} of ${slides.length}. ` +
+                `${quote} ${client}`;
+        }
+    }
+
+    function startRotation() {
+        clearInterval(timer);
+        timer = setInterval(() => showReview(current + 1), 10000);
+        pause.textContent = "⏸";
+        pause.setAttribute("aria-label", "Pause review carousel");
+    }
+
+    function stopRotation() {
+        clearInterval(timer);
+        timer = null;
+        pause.textContent = "▶";
+        pause.setAttribute("aria-label", "Play review carousel");
+    }
+
+    dots.forEach((dot) => {
+        dot.addEventListener("click", () => {
+            const selected = Number(dot.dataset.review);
+            const direction = selected > current ? 1 : -1;
+            showReview(selected, direction, true, true);
+            if (timer !== null) startRotation();
+        });
+    });
+
+    pause.addEventListener("click", () => {
+        if (timer === null) {
+            startRotation();
+        } else {
+            stopRotation();
+        }
+    });
+
+    reviewCarousel.addEventListener("focusin", (event) => {
+        if (!reviewCarousel.contains(event.relatedTarget) &&
+            event.target.matches(":focus-visible") &&
+            timer !== null) {
+            stopRotation();
+        }
+    });
+
+    controls.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+            event.preventDefault();
+            const direction = event.key === "ArrowRight" ? 1 : -1;
+            showReview(current + direction, direction, true, true);
+            dots[current].focus();
+            if (timer !== null) startRotation();
+        }
+    });
+
+    reducedMotion.addEventListener("change", (event) => {
+        if (event.matches) stopRotation();
+    });
+
+    document.body.classList.add("reviews-js");
+    showReview(0, 1, false);
+    controls.hidden = false;
+
+    if (reducedMotion.matches) {
+        stopRotation();
+    } else {
+        startRotation();
+    }
+}

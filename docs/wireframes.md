@@ -77,7 +77,8 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 │           "Featured review text..."      │
 │            ★★★★★ - Client name          │
 │                                          │
-│          [‹] 1 of 5 [Pause] [›]          │
+│              [●] [○] [○] [○] [○]        │
+│                    [Pause]               │
 │              [Read all reviews]          │
 ├──────────────────────────────────────────┤
 │ Home               Services & Prices     │
@@ -120,7 +121,8 @@ The hand sketches are an initial, basic version; these text wireframes reflect t
 |                   "Featured review text goes here..."                          |
 |                          *****  - Client name                                  |
 |                                                                                |
-|                       [<]  1 of 5  [Pause]  [>]                                |
+|                         [●] [○] [○] [○] [○]                                      |
+|                              [Pause]                                               |
 |                          [Read all reviews]                                    |
 |                                                                                |
 +--------------------------------------------------------------------------------+
@@ -557,4 +559,4 @@ On larger screens, show review cards in three columns, up to three rows at a tim
 +--------------------------------------------------------------------------------+
 ```
 
-The enquiry form does not request a home address or photo uploads, following the privacy decision recorded in the feature research. The featured review carousel appears on every page except Reviews, including Enquiry / Contact. Carousel controls include previous, pause and next. A simple success or error prompt is planned for implementation but is not shown as a separate wireframe state. FormSubmit is intended to send the automatic acknowledgement email; its privacy and delivery suitability still needs checking before launch.
+The enquiry form does not request a home address or photo uploads, following the privacy decision recorded in the feature research. The featured review carousel appears on every page except Reviews, including Enquiry / Contact. After reviewing the first implementation, the original Previous/Next controls were changed to compact pagination dots with Pause/Play centred underneath; the dots provide direct selection and keyboard users can move with the arrow keys. A simple success or error prompt is planned for implementation but is not shown as a separate wireframe state. FormSubmit is intended to send the automatic acknowledgement email; its privacy and delivery suitability still needs checking before launch.

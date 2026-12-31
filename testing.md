@@ -65,6 +65,28 @@ The screenshot below shows the closed menu at 375 × 667:
 
 ![Mobile header and footer at an emulated 393 by 852](./evidence/testing/mobile-footer-layout.png)
 
+## Home review carousel
+
+### Visual, control and keyboard checks
+
+- **Date:** 31/12/2026
+- **Environment:** Local website in a VS Code Chromium-based browser at desktop width.
+- **Steps:** Viewed the review section, selected Review 2 using its dot, pressed Right Arrow to move to Review 3, and operated the Pause control.
+- **Expected result:** One centred review is visible with five stars and a client name. The active dot changes, reviews slide horizontally, keyboard navigation selects the next review, and Pause becomes Play.
+- **Actual result:** The selected review and active dot changed correctly. Right Arrow moved from Review 2 to Review 3. The carousel exposed clear labels and Pause/Play state for each action.
+- **Status:** Pass.
+
+### Mobile and fallback checks
+
+- **Date:** 31/12/2026
+- **Environment:** Chromium-based browser at 375 × 812.
+- **Responsive result:** There was no horizontal overflow, one review was active, and all five dot controls measured 44 × 44 CSS pixels.
+- **Reduced motion:** The carousel opened in the Play state, auto-rotation did not start and the slide transition duration was 0 seconds.
+- **JavaScript disabled:** All five reviews were displayed as a readable vertical list, the carousel controls were hidden and no horizontal overflow was present.
+- **Accessibility structure:** Active slides were the only ones made interactive, inactive slides received `aria-hidden` and `inert`, and the live region announced manual review selection without repeatedly announcing automatic rotations.
+- **Status:** Pass for the completed browser checks.
+- **Outstanding:** Complete a dedicated screen-reader test and ask an unfamiliar visitor whether the section clearly communicates client confidence and the route to all reviews.
+
 ### Social media links
 
 - **Date:** 14/12/2026

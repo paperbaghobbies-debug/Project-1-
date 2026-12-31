@@ -641,3 +641,203 @@ h3 {
         gap: clamp(2.5rem, 6vw, 5rem);
     }
 }
+
+/* 6. HOME REVIEW CAROUSEL */
+
+.reviews-section {
+    padding: clamp(3rem, 7vw, 6rem) clamp(1rem, 5vw, 3rem);
+    background: #7f7367;
+    color: #faf3eb;
+    text-align: center;
+}
+
+.reviews-container {
+    max-width: 55rem;
+    margin: 0 auto;
+}
+
+.reviews-eyebrow {
+    margin: 0 0 0.5rem;
+    color: #faf3eb;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.reviews-section h2 {
+    margin: 0 0 2rem;
+    font-size: clamp(2.25rem, 5vw, 3.25rem);
+    line-height: 1.1;
+}
+
+.review-slides,
+.review-track {
+    display: block;
+}
+
+.reviews-js .review-slides {
+    overflow: hidden;
+}
+
+.reviews-js .review-track {
+    display: grid;
+}
+
+.reviews-js .review-slide {
+    grid-area: 1 / 1;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(100%);
+    transition: transform 500ms ease, opacity 500ms ease;
+}
+
+.reviews-js .review-slide.is-before {
+    transform: translateX(-100%);
+}
+
+.reviews-js .review-slide.is-after {
+    transform: translateX(100%);
+}
+
+.reviews-js .review-slide.is-active {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateX(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reviews-js .review-slide {
+        transition: none;
+    }
+}
+
+.review-slide {
+    margin: 0 0 1rem;
+    padding: 1rem clamp(0rem, 4vw, 2rem);
+    border: 0;
+    background: transparent;
+    color: #faf3eb;
+    box-sizing: border-box;
+}
+
+.review-controls[hidden] {
+    display: none;
+}
+
+.review-slide blockquote {
+    max-width: 50rem;
+    margin: 0 auto 1.25rem;
+    padding-left: 2.5rem;
+    position: relative;
+    font-family: "Noto Serif Display", Georgia, serif;
+    font-size: clamp(1.1rem, 3vw, 1.35rem);
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.review-slide blockquote::before {
+    content: "“";
+    position: absolute;
+    top: -0.75rem;
+    left: 0;
+    color: #e3d3c2;
+    font-size: 4rem;
+    line-height: 1;
+}
+
+.review-slide figcaption {
+    color: #faf3eb;
+    font-weight: 700;
+}
+
+.review-rating {
+    margin: 0 0 1rem;
+    color: #faf3eb;
+    font-size: 1.25rem;
+    letter-spacing: 0.15em;
+}
+
+.review-controls:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    margin-top: 1.5rem;
+}
+
+.review-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.review-dot,
+.review-pause {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #faf3eb;
+    font: inherit;
+    cursor: pointer;
+}
+
+.review-dot {
+    position: relative;
+}
+
+.review-dot::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #e3d3c2;
+    transform: translate(-50%, -50%);
+}
+
+.review-dot[aria-current="true"]::before {
+    background: #342b24;
+}
+
+.review-pause {
+    font-size: 1.1rem;
+}
+
+.review-dot:focus-visible,
+.review-pause:focus-visible,
+.reviews-link:focus-visible {
+    outline: 3px solid #faf3eb;
+    outline-offset: 3px;
+}
+
+.review-dot:hover::before {
+    background: #342b24;
+}
+
+.reviews-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    margin-top: 1.5rem;
+    padding: 0.65rem 1rem;
+    border: 2px solid #faf3eb;
+    border-radius: 0.5rem;
+    background: #faf3eb;
+    color: #342b24;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.reviews-link:hover {
+    background: #342b24;
+    color: #faf3eb;
+}

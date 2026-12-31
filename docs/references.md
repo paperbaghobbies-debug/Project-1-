@@ -22,6 +22,16 @@ This is a working log of research and external code that informs or is used in t
 - **Use:** UX learning referenced in my design approach.
 - **Date accessed:** To add.
 
+### Review carousel design inspiration
+
+- **Source:** [Matthew Grant Hairdressing](https://www.matthewgranthairdressing.co.uk)
+- **Author or organisation:** Matthew Grant Hairdressing
+- **Use:** I inspected the Home page testimonial carousel and used its centred quotation, client name, full-width section and compact pagination dots as design inspiration.
+- **Changes made:** I designed the carousel independently for Hair by Lydia using Lydia's approved review content, colour palette and five-star ratings. I added horizontal sliding, a Pause/Play control, keyboard navigation, live announcements and reduced-motion support. I did not copy the reference site's branding or code.
+- **Where it is used:** Home page review carousel.
+- **Licence or attribution requirements:** Used as a visual reference only; no reference-site text, branding or code was copied.
+- **Date accessed:** 31/12/2026.
+
 More feature and competitor sources are recorded alongside my findings in [feature research](./feature-research.md) and [competitor research](./competitor-research.md). I still need to identify the specific Figma and freeCodeCamp resources mentioned in my project notes.
 
 ## Font
