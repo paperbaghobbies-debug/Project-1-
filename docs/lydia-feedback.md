@@ -134,6 +134,10 @@ How do you feel about the overall direction and these colours?
 
 Lydia agreed that repeating calls to action throughout the Home page could feel overwhelming. The current plan is to keep calls to action out of the hero slideshow and put Gallery and Enquiry links in the About section. Her earlier feedback about encouraging enquiries remains recorded above.
 
+### Follow-up on 31/12/2026
+
+While reviewing the About section, Lydia asked for more "magic and jazz" and supported a subtle animation. The decision was to animate the decorative shapes around her photo only, moving them gently in opposite directions on hover. The content remains stable, and the motion is disabled for visitors who have enabled reduced-motion preferences.
+
 
 
 

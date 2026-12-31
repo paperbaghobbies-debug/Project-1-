@@ -207,6 +207,7 @@ The following checks are for the user stories documented so far. They are planne
 - **14/12/2026 – Header focus:** I added JavaScript to adjust the scroll offset to the header's height because the expanded menu could cover content reached by keyboard. The offset adapts as the header changes size. On short mobile screens, the open header scrolls with the page to leave enough space for the content.
 - **14/12/2026 – Home hero and About:** After considering enquiry, then Services and Gallery links in the hero, I decided the slideshow should have no calls to action. Lydia agreed that repeating calls to action throughout Home could feel overwhelming. Instead, the About section will link to Gallery and Enquiry; enquiry remains accessible through the header or mobile menu and the planned footer. I will test whether visitors can find the enquiry route easily.
 - **14/12/2026 – Shared footer:** I chose a smaller logo, contact links in the centre and navigation on the right for desktop. On mobile, navigation appears above centred social links to keep the layout clear on narrow screens. The header and footer use a darker taupe with gold hover text to retain the branding while improving contrast.
+- **31/12/2026 – About photo motion:** While reviewing the completed About section, Lydia asked for a little more "magic and jazz". I added a subtle hover interaction to the image and its cream backdrop, moving the two shapes gently in opposite directions. The movement is brief and uses `prefers-reduced-motion` so it is removed for visitors who do not want animation. This adds personality without changing the content, hierarchy or access to the Gallery and Enquiry links.
 
 
 Lydia's questionnaire and follow-up feedback helped shape the website's structure. She preferred separate pages rather than one long page, while agreeing that the About section could remain on the Home page.
@@ -284,6 +285,12 @@ The menu, responsive layout, keyboard focus and JavaScript-disabled fallback hav
 ### Shared footer — implemented on Home
 
 The Home page includes a responsive footer with navigation, an enquiry link and Lydia's supplied social and WhatsApp links. Layout and keyboard checks are recorded in [testing.md](./testing.md), along with the project owner's report that the social media links work. The footer needs to be added to future pages; screen-reader testing and links to pages not yet built remain outstanding.
+
+### About section — implemented on Home
+
+The Home page now includes Lydia's photo and a relevant biography drawn from her previously supplied content. The section uses the approved warm cream, taupe and brown palette, with the photo above the text on mobile and beside it on wider screens. It links visitors to the Gallery and Enquiry pages without adding more calls to action to the hero.
+
+At Lydia's request, the photo and its decorative cream backdrop move gently in opposite directions on hover to add personality without becoming a distraction. The motion is decorative, does not control any functionality and is removed when a visitor has enabled reduced-motion preferences.
 
 As each feature is built, I will document what it does, why it was chosen and any important changes or challenges.
 
